@@ -692,3 +692,6 @@ body[data-gallery] .masthead a{text-shadow:none}
  .home-viewer-close,.home-viewer-close:focus-visible{outline:none;box-shadow:none;-webkit-tap-highlight-color:transparent}
  .home-viewer-close:focus-visible{background:rgba(0,0,0,.32)}
 }
+
+/* Shared external-site marker; the link's existing hover underline is unchanged. */
+#about-links a.about-design::after{content:"↗";content:"↗" / "";display:inline-block;font-size:.72em;line-height:1;vertical-align:.32em;margin-left:.32em;text-decoration:none}
