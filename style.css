@@ -712,3 +712,9 @@ body[data-gallery] .masthead a{text-shadow:none}
 
 #about-links a.about-design::after,#about-links a.about-art::after{content:none}
 #about-links a:is(.about-design,.about-art):is(:hover,:focus-visible){text-decoration:underline;text-underline-offset:.25em}
+
+/* Desktop About: preserve the text column and hang the external marker in its left margin. */
+@media (min-width:721px){
+ #about-links a:is(.about-design,.about-art){position:relative;display:block;width:max-content;gap:0}
+ #about-links a:is(.about-design,.about-art)::before{position:absolute;left:-1.08rem;top:50%;transform:translateY(-50%);margin:0;pointer-events:none}
+}
