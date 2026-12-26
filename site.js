@@ -210,7 +210,7 @@ function draw(focus=false){
  delete document.body.dataset.gallery;
  delete document.body.dataset.seriesTone;
  document.querySelector('#about-label').textContent=lang==='fr'?'À propos':lang==='zh'?'关于':'About';
- document.querySelector('#about-links').innerHTML=['bio','contact'].map(k=>'<a href="#'+k+'"'+(page===k?' aria-current="page"':'')+'>'+d[k]+'</a>').join('')+'<a class="about-design" href="https://design.wang-yihan.com">'+(lang==='zh'?'设计作品':'Design')+'</a>';
+ document.querySelector('#about-links').innerHTML=['bio','contact'].map(k=>'<a href="#'+k+'"'+(page===k?' aria-current="page"':'')+'>'+d[k]+'</a>').join('')+'<a class="about-design" href="https://design.wang-yihan.com">'+(lang==='zh'?'设计作品':'Design')+'</a><a aria-disabled="true" style="pointer-events:none" title="'+(lang==='zh'?'建设中':lang==='fr'?'En construction':'Under construction')+'">'+(lang==='zh'?'艺术':'Art')+'</a>';
  document.querySelectorAll('[data-lang]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.lang===lang)));
  document.querySelector('#nav').innerHTML=['personal','work'].map(k=>'<a href="#'+k+'"'+(sec===k?' aria-current="page"':'')+'>'+l[k]+'</a>').join('');
 
