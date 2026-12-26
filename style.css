@@ -706,3 +706,6 @@ body[data-gallery] .masthead a{text-shadow:none}
   body[data-page=home] .colour-study a[data-home-photo] img{transition:transform 650ms cubic-bezier(.2,.7,.2,1);transform-origin:center center}
   html:not([data-home-viewer]) body[data-page=home] .colour-study a[data-home-photo]:is(:hover,:focus-visible) img{transform:scale(1.04)}
 }
+
+/* Identical external navigation arrow in EN, FR and 中文; Art is a pending destination. */
+#about-links a.about-design,#about-links a[aria-disabled="true"]{display:inline-flex;align-items:center;gap:.288rem;width:max-content}#about-links a.about-design::after,#about-links a[aria-disabled="true"]::after{content:"";display:inline-block;width:.792rem;height:.792rem;flex:0 0 .792rem;vertical-align:middle;margin-left:0;background:currentColor;opacity:.76;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none'%3E%3Cpath d='M2.5 13.5L13.5 2.5M5 2.5H13.5V11' stroke='black' stroke-width='1.35' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center / contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none'%3E%3Cpath d='M2.5 13.5L13.5 2.5M5 2.5H13.5V11' stroke='black' stroke-width='1.35' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center / contain no-repeat;text-decoration:none}
