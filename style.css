@@ -726,3 +726,7 @@ body[data-gallery] .masthead a{text-shadow:none}
  .utility .about-links :is(a,.about-design){padding:0;line-height:1.53}
  .utility .languages{gap:12px;padding:4px 0 0;line-height:1.53}
 }
+
+/* About: closer upper and lower panels, matched to the design portfolio. */
+@media (min-width:721px){.utility .about-links{bottom:calc(100% - 5px);padding-bottom:6.75px}.utility .languages{top:calc(100% - 4px);padding-top:3px}}
+@media (max-width:720px){.utility details[open] .about-links{position:relative;top:3px}.utility:has(details[open]) .languages{position:relative;top:-3px}}
